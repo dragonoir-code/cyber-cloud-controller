@@ -1,0 +1,6 @@
+# ne pas envoyer les certificats secret generés
+certs/server.crt
+certs/server.key
+
+#ne pas envoyer le binaire compilé localement si tu en as un
+cyber-controller
